@@ -1,0 +1,422 @@
+/* --- Global Styles and Reset --- */
+:root {
+    --color-blue: #007bff; /* Primary Blue */
+    --color-white: #ffffff;
+    --color-light-gray: #f4f7f9; /* Background Gray */
+    --color-dark-gray: #333; /* Text */
+    --color-text-light: #6c757d; /* Subtext */
+    --color-accent-blue: #0056b3; /* Darker Blue for Hover/CTA */
+    --transition-speed: 0.3s;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    color: var(--color-dark-gray);
+    background-color: var(--color-white);
+    scroll-behavior: smooth;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+
+/* --- Navigation Bar --- */
+#navbar {
+    background: var(--color-white);
+    color: var(--color-dark-gray);
+    padding: 10px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+#navbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#navbar .logo {
+    font-size: 1.5em;
+    color: var(--color-blue);
+    font-weight: 700;
+}
+
+#navbar ul {
+    list-style: none;
+    display: flex;
+}
+
+#navbar ul li a {
+    color: var(--color-dark-gray);
+    text-decoration: none;
+    padding: 0 15px;
+    font-weight: 500;
+    transition: color var(--transition-speed);
+}
+
+#navbar ul li a:hover {
+    color: var(--color-blue);
+}
+
+/* --- Sections & Titles --- */
+.content-section {
+    padding: 80px 0;
+    text-align: center;
+}
+
+.bg-light-gray {
+    background-color: var(--color-light-gray);
+}
+
+.section-title {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+    color: var(--color-dark-gray);
+}
+
+.section-subtitle {
+    font-size: 1.2em;
+    color: var(--color-text-light);
+    margin-bottom: 40px;
+}
+
+/* --- Hero Section (1) --- */
+.hero-section {
+    background: linear-gradient(135deg, var(--color-blue) 0%, var(--color-accent-blue) 100%);
+    color: var(--color-white);
+    padding: 100px 0;
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero-content {
+    max-width: 800px;
+}
+
+.hero-content h2 {
+    font-size: 3.5em;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.hero-content p {
+    font-size: 1.4em;
+    margin-bottom: 30px;
+    font-weight: 300;
+}
+.hero-image{
+    width: 300px;
+    margin-top: 20px;
+    height: auto;
+    border-radius: 20px;
+}
+
+
+.cta-button {
+    display: inline-block;
+    background: var(--color-white);
+    color: var(--color-blue);
+    padding: 15px 30px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: 600;
+    font-size: 1.1em;
+    transition: background var(--transition-speed), transform var(--transition-speed);
+    border: none;
+    cursor: pointer;
+}
+
+.cta-button:hover {
+    background: var(--color-light-gray);
+    transform: translateY(-2px);
+}
+
+/* --- Smooth Animations for Hero --- */
+.animate-in {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInSlideUp 0.8s forwards;
+}
+
+.delay-1 { animation-delay: 0.3s; }
+.delay-2 { animation-delay: 0.6s; }
+
+@keyframes fadeInSlideUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* --- What is ML Section (2) --- */
+.explanation-blocks {
+    display: flex;
+    justify-content: space-around;
+    gap: 30px;
+    margin-bottom: 50px;
+}
+
+.explanation-block {
+    flex: 1;
+    padding: 30px;
+    background: var(--color-white);
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    transition: transform var(--transition-speed);
+}
+
+.explanation-block:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+}
+
+.explanation-block i {
+    font-size: 3em;
+    color: var(--color-blue);
+    margin-bottom: 15px;
+}
+
+.explanation-block h3 {
+    margin-bottom: 10px;
+}
+
+/* --- Interactive Features --- */
+.interactive-feature {
+    margin: 50px auto 0;
+    padding: 30px;
+    max-width: 700px;
+    border: 1px dashed var(--color-blue);
+    border-radius: 8px;
+    background-color: var(--color-white);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.interactive-button {
+    background: var(--color-blue);
+    color: var(--color-white);
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    transition: background var(--transition-speed), transform var(--transition-speed);
+    margin-top: 15px;
+}
+
+.interactive-button:hover {
+    background: var(--color-accent-blue);
+    transform: scale(1.02);
+}
+
+.result-box {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: var(--color-light-gray);
+    border-left: 5px solid var(--color-blue);
+    text-align: left;
+    font-weight: 500;
+    min-height: 50px;
+}
+
+/* --- Types of ML Section (3) --- */
+.ml-types-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    text-align: left;
+}
+
+.type-card {
+    background: var(--color-white);
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: transform var(--transition-speed), box-shadow var(--transition-speed);
+}
+
+.type-card:hover {
+    transform: scale(1.03);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+.type-card i {
+    font-size: 2.5em;
+    color: var(--color-blue);
+    margin-bottom: 15px;
+}
+
+.type-card h3 {
+    color: var(--color-blue);
+    margin-bottom: 10px;
+}
+
+.type-card .example {
+    font-style: italic;
+    margin-top: 15px;
+    border-top: 1px solid var(--color-light-gray);
+    padding-top: 10px;
+    color: var(--color-text-light);
+}
+
+/* --- Applications Section (4) --- */
+.application-cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.app-card {
+    padding: 20px;
+    background: var(--color-white);
+    border-radius: 5px;
+    border: 1px solid var(--color-light-gray);
+    transition: background-color var(--transition-speed);
+}
+
+.app-card:hover {
+    background-color: var(--color-light-gray);
+}
+
+.app-card i {
+    font-size: 2em;
+    margin-bottom: 10px;
+}
+
+.app-card h4 {
+    margin-bottom: 10px;
+    color: var(--color-blue);
+}
+
+/* --- Mini Quiz Section (5) --- */
+#quiz-questions {
+    text-align: left;
+}
+
+.quiz-question {
+    background: var(--color-white);
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.quiz-question p {
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.quiz-option {
+    display: block;
+    margin-bottom: 8px;
+    cursor: pointer;
+}
+
+.quiz-option input[type="radio"] {
+    margin-right: 10px;
+    accent-color: var(--color-blue);
+}
+
+#submit-quiz-btn:disabled {
+    background: #ccc;
+    cursor: not-allowed;
+}
+
+/* --- Contact Section (6) --- */
+.contact-form {
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1em;
+}
+
+/* --- Footer --- */
+footer {
+    background: var(--color-dark-gray);
+    color: var(--color-white);
+    text-align: center;
+    padding: 20px 0;
+    font-size: 0.9em;
+}
+
+/* --- Responsive Design (Mobile and Tablet) --- */
+@media (max-width: 768px) {
+    /* Navbar collapse */
+    #navbar .container {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    #navbar ul {
+        flex-direction: column;
+        width: 100%;
+        margin-top: 10px;
+        align-items: center;
+    }
+
+    #navbar ul li a {
+        padding: 8px 0;
+        display: block;
+    }
+
+    /* Hero adjustments */
+    .hero-content h2 {
+        font-size: 2.5em;
+    }
+
+    .hero-content p {
+        font-size: 1.1em;
+    }
+
+    /* Section adjustments */
+    .content-section {
+        padding: 60px 0;
+    }
+
+    .explanation-blocks {
+        flex-direction: column;
+    }
+
+    /* Grid adjustments */
+    .ml-types-grid,
+    .application-cards-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Contact form alignment */
+    .contact-form {
+        padding: 0 10px;
+    }
+}

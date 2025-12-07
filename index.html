@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ML for Beginners - Interactive Guide</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <nav id="navbar">
+        <div class="container">
+            <h1 class="logo">ML Basics</h1>
+            <ul>
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#what-is-ml">What Is ML?</a></li>
+                <li><a href="#types-of-ml">Types</a></li>
+                <li><a href="#applications">Applications</a></li>
+                <li><a href="#quiz-section">Quiz</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <section id="hero" class="hero-section">
+            <div class="hero-content">
+                <h2 class="animate-in">Master the **Basics** of Machine Learning</h2>
+                <p class="animate-in delay-1">Start your journey into the world of Artificial Intelligence. Understand the core concepts, types, and real-world applications with our interactive guide.</p>
+                <a href="#what-is-ml" class="cta-button animate-in delay-2">Start Learning Now <i class="fas fa-arrow-right"></i></a>
+            </div>
+            
+            <img src="Gemini_Generated_Image_xp7ibaxp7ibaxp7i.png" alt="Neural network diagram" class="hero-image">
+        </section>
+
+        <section id="what-is-ml" class="content-section">
+            <div class="container">
+                <h2 class="section-title">🤔 What is Machine Learning?</h2>
+                <p class="section-subtitle">ML is an AI subset where systems learn from data to identify patterns and make decisions with minimal human intervention.</p>
+                
+                <div class="explanation-blocks">
+                    <div class="explanation-block">
+                        <i class="fas fa-database"></i>
+                        <h3>Data-Driven</h3>
+                        <p>ML algorithms need large amounts of data to 'train' and improve their accuracy over time.</p>
+                    </div>
+                    <div class="explanation-block">
+                        <i class="fas fa-brain"></i>
+                        <h3>Pattern Recognition</h3>
+                        <p>The core task of ML is finding hidden structures and relationships within the complex input data.</p>
+                    </div>
+                    <div class="explanation-block">
+                        <i class="fas fa-cogs"></i>
+                        <h3>Automation</h3>
+                        <p>It allows computers to perform tasks that typically require human intelligence, like prediction and classification.</p>
+                    </div>
+                </div>
+
+                <div class="interactive-feature">
+                    <h3>💡 Interactive Classification Demo</h3>
+                    <p>Click the button to see a simplified example of how an ML model classifies new data (like a new email being either "Spam" or "Not Spam").</p>
+                    <button id="classify-btn" class="interactive-button">Run Classification Example</button>
+                    <div id="classification-result" class="result-box">Click the button to see the result...</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="types-of-ml" class="content-section bg-light-gray">
+            <div class="container">
+                <h2 class="section-title">📊 Three Types of Machine Learning</h2>
+                <div class="ml-types-grid">
+                    <div class="type-card">
+                        <i class="fas fa-user-check"></i>
+                        <h3>Supervised Learning</h3>
+                        <p>Uses **labeled data** (input-output pairs) to train the model. The model learns a function that maps inputs to outputs. Think of it as learning with a "teacher."</p>
+                        <p class="example">**Example:** Predicting house prices based on historical data.</p>
+                    </div>
+                    <div class="type-card">
+                        <i class="fas fa-layer-group"></i>
+                        <h3>Unsupervised Learning</h3>
+                        <p>Uses **unlabeled data** to find hidden patterns or groupings (clustering). The model works without a "teacher" or predefined answers.</p>
+                        <p class="example">**Example:** Grouping customers with similar purchasing habits.</p>
+                    </div>
+                    <div class="type-card">
+                        <i class="fas fa-medal"></i>
+                        <h3>Reinforcement Learning</h3>
+                        <p>An **agent** learns to make decisions by performing actions in an environment to maximize a cumulative **reward**. Learning through trial and error.</p>
+                        <p class="example">**Example:** Training an AI to play chess or navigate a complex maze.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="applications" class="content-section">
+            <div class="container">
+                <h2 class="section-title">🌍 Real-World Applications</h2>
+                <div class="application-cards-grid">
+                    <div class="app-card">
+                        <i class="fas fa-heartbeat icon-blue"></i>
+                        <h4>Healthcare</h4>
+                        <p>AI models detect diseases (like cancer in X-rays) with high accuracy, speeding up diagnosis and personalizing treatment plans.</p>
+                    </div>
+                    <div class="app-card">
+                        <i class="fas fa-chart-line icon-blue"></i>
+                        <h4>Finance</h4>
+                        <p>Used for algorithmic trading, fraud detection (identifying unusual transactions), and assessing credit risk for loan applications.</p>
+                    </div>
+                    <div class="app-card">
+                        <i class="fas fa-user-graduate icon-blue"></i>
+                        <h4>Education</h4>
+                        <p>Personalized learning platforms adapt to a student's pace and style, recommending specific materials to maximize learning efficiency.</p>
+                    </div>
+                    <div class="app-card">
+                        <i class="fas fa-shopping-cart icon-blue"></i>
+                        <h4>E-commerce</h4>
+                        <p>Recommendation engines (e.g., "People who bought this also bought...") that suggest products based on browsing history and purchase patterns.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="quiz-section" class="content-section bg-light-gray">
+            <div class="container">
+                <h2 class="section-title">🧠 Test Your Knowledge: Mini Quiz</h2>
+                <div id="quiz-container">
+                    <div id="quiz-questions"></div>
+                    <button id="submit-quiz-btn" class="interactive-button" disabled>Submit Answers</button>
+                    <div id="quiz-result" class="result-box"></div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="contact" class="content-section">
+            <div class="container">
+                <h2 class="section-title">📧 Get in Touch</h2>
+                <p class="section-subtitle">Have questions or feedback on the guide? Send us a message!</p>
+                <form id="contact-form" class="contact-form">
+                    <div class="form-group">
+                        <label for="name">Name:</label>
+                        <input type="text" id="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message:</label>
+                        <textarea id="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="cta-button">Send Message</button>
+                    <p id="form-message" class="result-box"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 ML for Beginners. | Designed with 💙 for learning.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
